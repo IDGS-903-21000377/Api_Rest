@@ -1,0 +1,26 @@
+# Archivos temporales de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Carpetas de build de .NET
+bin/
+obj/
+out/
+
+# Logs
+*.log
+
+# Archivos de publicación
+publish/
+
+# Configuraciones locales ocultas
+*.env
+.env*
+
+# Archivos de Docker generados
+docker-compose.override.yml
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
